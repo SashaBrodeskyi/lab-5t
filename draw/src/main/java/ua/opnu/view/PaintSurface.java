@@ -110,6 +110,13 @@ public class PaintSurface extends JComponent {
         this.shapeType = type;
     }
 
+    public void clean() {
+        shapes.clear();
+        startDrag = null;
+        endDrag = null;
+        repaint();
+    }
+
     /*
      * Метод paint викликається автоматично, коли відбувається перемалювання
      * вікна. Ми самі його не викликаємо!

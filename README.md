@@ -1,5 +1,26 @@
 # Лабораторна робота 5: Принцип поліморфізму
 
+## Збірка та запуск
+
+Потрібні JDK 17 або новіший та Maven. У корені проєкту виконайте:
+
+```shell
+mvn clean package
+```
+
+Запуск кожного завдання:
+
+```shell
+java -cp TimeSpan/target/classes ua.opnu.Main
+java -cp Person/target/classes ua.opnu.Main
+java -cp roshambo/target/classes ua.opnu.Main
+java -cp draw/target/classes ua.opnu.Main
+```
+
+В IntelliJ IDEA відкрийте кореневий `pom.xml` як Maven-проєкт.
+Кожне завдання має власний клас `ua.opnu.Main` у відповідному модулі.
+У Draw кнопка `Ellipse` обирає еліпс, а `Clear` очищає поле малювання.
+
 
 ## Завдання 1. Клас `TimeSpan` та перевантаження методів
 
